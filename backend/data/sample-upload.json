@@ -1,0 +1,25 @@
+{
+  "company": "Acme Support",
+  "products": [
+    {
+      "name": "Acme CRM",
+      "pricing": "Starts at $29/month",
+      "supportEmail": "support@acme.example"
+    },
+    {
+      "name": "Acme Analytics",
+      "pricing": "Starts at $49/month",
+      "supportEmail": "analytics@acme.example"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is your refund policy?",
+      "answer": "You can request a full refund within 14 days."
+    },
+    {
+      "question": "Do you offer onboarding?",
+      "answer": "Yes, onboarding sessions are available for enterprise plans."
+    }
+  ]
+}

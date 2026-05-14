@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Builder Studio</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="bg-app">
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <h1>Nova Builder Studio</h1>
+          <p class="subtext">Upload data and build your grounded chatbot experience.</p>
+        </div>
+        <div class="topbar-actions">
+          <span id="userBadge" class="badge"></span>
+          <button id="logoutBtn" class="btn-secondary">Logout</button>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>Upload Dataset</h2>
+        <p class="subtext">Supported formats: JSON, PDF, DOCX, or website URL</p>
+        <input id="fileInput" type="file" accept=".json,.pdf,.docx" />
+        <textarea id="jsonInput" rows="8" placeholder='{"faq":[{"q":"...","a":"..."}]} (or paste JSON text)' style="display:none;"></textarea>
+        <input id="websiteUrlInput" type="url" placeholder="Website URL to scrape (https://...)" />
+        <input id="chatbotNameInput" type="text" placeholder="Chatbot name (optional)" />
+        <input id="chatbotIdInput" type="text" placeholder="Optional chatbotId (leave blank to auto-generate)" />
+        <div class="row">
+          <button id="uploadBtn">Upload Data</button>
+          <button id="scrapeBtn" class="btn-secondary">Scrape Website</button>
+        </div>
+        <p id="uploadStatus" class="status"></p>
+      </section>
+
+      <section class="card">
+        <h2>Chat Playground</h2>
+        <input id="activeChatbotId" type="text" placeholder="Chatbot ID" />
+        <div id="chatBox" class="chat-box"></div>
+        <div class="row">
+          <input id="questionInput" type="text" placeholder="Ask a question..." />
+          <button id="sendBtn">Send</button>
+        </div>
+        <p id="chatStatus" class="status"></p>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

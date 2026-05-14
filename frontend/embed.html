@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Embedded Chatbot</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+        background: #eef2ff;
+        color: #0f172a;
+      }
+      .wrap {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        max-width: 420px;
+        margin: 0 auto;
+        border-radius: 24px;
+        overflow: hidden;
+        background: #ffffff;
+        box-shadow: 0 20px 64px rgba(15, 23, 42, 0.12);
+      }
+      .embed-header {
+        padding: 18px 20px;
+        background: #2563eb;
+        color: white;
+      }
+      .embed-header h1 {
+        margin: 0;
+        font-size: 18px;
+        letter-spacing: -0.03em;
+      }
+      .embed-header p {
+        margin: 8px 0 0;
+        opacity: 0.88;
+        font-size: 13px;
+      }
+      #messages {
+        flex: 1;
+        overflow-y: auto;
+        padding: 16px;
+        background: #f8fafc;
+      }
+      .msg {
+        margin: 10px 0;
+        padding: 12px 14px;
+        border-radius: 18px;
+        line-height: 1.7;
+        white-space: pre-wrap;
+      }
+      .user {
+        background: #e0f2fe;
+        align-self: flex-end;
+      }
+      .bot {
+        background: #dcfce7;
+        align-self: flex-start;
+      }
+      .composer {
+        display: flex;
+        gap: 10px;
+        padding: 14px 16px;
+        border-top: 1px solid #e2e8f0;
+        background: #ffffff;
+      }
+      input,
+      button {
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1px solid #cbd5e1;
+        font-size: 14px;
+      }
+      input {
+        flex: 1;
+        outline: none;
+      }
+      button {
+        background: #2563eb;
+        color: white;
+        border: none;
+        cursor: pointer;
+      }
+      @media (max-width: 520px) {
+        .wrap {
+          height: 100vh;
+          box-shadow: none;
+          border-radius: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="embed-header">
+        <h1>Chatbot</h1>
+        <p>Fast answers from your dataset.</p>
+      </div>
+      <div id="messages"></div>
+      <div class="composer">
+        <input id="q" placeholder="Ask your question..." />
+        <button id="send">Send</button>
+      </div>
+    </div>
+    <script src="/embed.js"></script>
+  </body>
+</html>
+        color: white;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="messages"></div>
+      <div class="composer">
+        <input id="q" placeholder="Ask..." />
+        <button id="send">Send</button>
+      </div>
+    </div>
+    <script src="/embed.js"></script>
+  </body>
+</html>

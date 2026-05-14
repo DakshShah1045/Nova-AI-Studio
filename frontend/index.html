@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Builder Access</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="bg-auth">
+    <div class="splash-screen">
+      <div class="splash-content">
+        <h1 class="splash-title">Nova Studio</h1>
+        <p class="splash-subtitle">Daksh Shah</p>
+      </div>
+    </div>
+    <div class="brand-header animate-fade-in">
+      <h1 class="brand-name animate-slide-down">Nova</h1>
+      <p class="brand-tagline animate-slide-down" style="animation-delay: 0.2s">AI Chatbot Builder</p>
+      <p class="creator-name animate-slide-up">Crafted by Daksh Shah</p>
+    </div>
+    <main class="auth-layout">
+      <section class="hero">
+        <p class="pill animate-fade-in" style="animation-delay: 0.4s">Private Beta</p>
+        <h1 class="animate-slide-down" style="animation-delay: 0.5s">Build Your AI Chatbot SaaS</h1>
+        <p class="animate-slide-down" style="animation-delay: 0.6s">
+          Create grounded AI assistants from your own data. Register to request access, then start
+          building once approved.
+        </p>
+      </section>
+
+      <section class="glass-card animate-slide-up" style="animation-delay: 0.7s">
+        <h2>Access Portal</h2>
+        <p class="subtext">Register with email + username, then wait for approval.</p>
+        <input id="email" type="email" placeholder="Work email" />
+        <input id="username" type="text" placeholder="Username (letters, numbers, _)" />
+        <input id="password" type="password" placeholder="Password (min 6 chars)" />
+        <div class="row">
+          <button id="registerBtn">Register</button>
+          <button id="loginBtn" class="btn-secondary">Login</button>
+        </div>
+
+        <div class="status-card">
+          <p><strong>Account Status:</strong> <span id="approvalStatus">Not signed in</span></p>
+          <p id="authStatus" class="status"></p>
+        </div>
+
+        <button id="startBtn" disabled>Start Developing</button>
+      </section>
+
+      <section class="glass-card admin-card animate-slide-up" style="animation-delay: 0.8s">
+        <h2>Admin Review</h2>
+        <p class="subtext">Approve or reject access requests visually.</p>
+        <input id="adminKey" type="password" placeholder="Enter ADMIN_KEY" />
+        <div class="row">
+          <button id="loadUsersBtn">Load Requests</button>
+          <button id="clearAdminKeyBtn" class="btn-secondary">Clear Key</button>
+        </div>
+        <p id="adminStatus" class="status"></p>
+        <div id="adminUserList" class="admin-list"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <div class="footer-content">
+        <p>&copy; 2026 DataPilot by Byte Tech Labs. Empower your business with custom AI. Built by Daksh Shah</p>
+        <div class="footer-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Support</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

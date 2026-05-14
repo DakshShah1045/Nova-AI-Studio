@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "framework": null,
+  "buildCommand": "npm install --prefix backend",
+  "installCommand": "npm install --prefix backend",
+  "outputDirectory": "frontend",
+  "env": {
+    "GEMINI_API_KEY": "@gemini_api_key",
+    "ADMIN_KEY": "@admin_key",
+    "CHAT_MODEL": "gemini-2.5-flash",
+    "EMBEDDING_MODEL": "gemini-embedding-001",
+    "TOP_K": "5",
+    "MAX_CONTEXT_CHARS": "5000",
+    "MIN_SIMILARITY": "0.2",
+    "NODE_ENV": "production"
+  },
+  "regions": ["iad1"],
+  "functions": {
+    "api/index.js": {
+      "runtime": "nodejs18.x",
+      "memory": 1024,
+      "maxDuration": 60
+    }
+  },
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "api/index.js"
+    },
+    {
+      "src": "/health",
+      "dest": "api/index.js"
+    },
+    {
+      "src": "/widget(.*)",
+      "dest": "api/index.js"
+    },
+    {
+      "src": "/embed",
+      "dest": "api/index.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "frontend/$1"
+    }
+  ]
+}
+
