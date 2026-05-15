@@ -56,7 +56,7 @@ function isGreetingOnly(question) {
 
 async function generateGroundedAnswer(question, retrievedChunks, conversationHistory = []) {
   if (isGreetingOnly(question)) {
-    return "Hey! I am ready to help. Ask me anything about your uploaded data.";
+    return "Hey! I am ready to help. Go ahead and I will solve your issues . ";
   }
 
   const topScore = retrievedChunks[0]?.score ?? 0;
@@ -106,7 +106,7 @@ async function generateGroundedAnswer(question, retrievedChunks, conversationHis
     }
   });
 
-  return completion.text?.trim() || "Not available in provided data";
+  return completion.text?.trim() || "No such information is present in company's data.";
 }
 
 module.exports = {
